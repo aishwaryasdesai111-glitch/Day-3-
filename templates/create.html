@@ -1,0 +1,75 @@
+<!-- templates/create.html -->
+
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Create Shipment</title>
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+
+</head>
+
+<body>
+
+<nav>
+    <div class="nav-wrapper blue">
+        <a href="/" class="brand-logo center">Shoe Logistics</a>
+
+        <ul class="left hide-on-med-and-down">
+            <li><a href="/">Home</a></li>
+            <li><a href="/create">Create</a></li>
+            <li><a href="/read">Read</a></li>
+            <li><a href="/chart">Charts</a></li>
+        </ul>
+    </div>
+</nav>
+
+<div class="container">
+
+    <h4>Create Shipment</h4>
+
+    <form method="POST">
+
+        <div class="input-field">
+            <input type="text" name="shoe_name" required>
+            <label>Shoe Name</label>
+        </div>
+
+        <div class="input-field">
+            <input type="text" name="brand" required>
+            <label>Brand</label>
+        </div>
+
+        <div class="input-field">
+            <input type="number" name="quantity" required>
+            <label>Quantity</label>
+        </div>
+
+        <div class="input-field">
+            <input type="text" name="source" required>
+            <label>Source</label>
+        </div>
+
+        <div class="input-field">
+            <input type="text" name="destination" required>
+            <label>Destination</label>
+        </div>
+
+        <div class="input-field">
+            <select name="delivery_status" class="browser-default">
+                <option value="Pending">Pending</option>
+                <option value="In Transit">In Transit</option>
+                <option value="Delivered">Delivered</option>
+            </select>
+        </div>
+
+        <button class="btn blue">Create</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>

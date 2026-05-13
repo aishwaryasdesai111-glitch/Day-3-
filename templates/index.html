@@ -1,0 +1,512 @@
+# Dark Fire Theme Shoe Logistics Website
+
+## Updated `index.html`
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shoe Logistics Dashboard</title>
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&display=swap"
+    rel="stylesheet">
+
+    <style>
+
+        *{
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body{
+            margin:0;
+            padding:0;
+            background:
+            linear-gradient(rgba(0,0,0,0.88), rgba(20,0,0,0.92)),
+            url('https://assets.adidas.com/images/w_1880,f_auto,q_auto/7d22df0d6e4c4cf7b3ef9f3f7e9c0e7_9366/Ultraboost_5_Shoes_White_ID8812_01_standard.jpg');
+            background-size:cover;
+            background-attachment:fixed;
+            color:white;
+            overflow-x:hidden;
+        }
+
+        nav{
+            background:linear-gradient(90deg,#000000,#1a0000,#330000);
+            box-shadow:0 0 20px #ff5722;
+        }
+
+        .brand-logo{
+            font-weight:bold;
+            letter-spacing:2px;
+        }
+
+        .hero{
+            padding:90px 0;
+            text-align:center;
+        }
+
+        .hero h1{
+            font-size:65px;
+            font-weight:700;
+            color:#ff7043;
+            text-shadow:0 0 20px #ff5722;
+        }
+
+        .hero p{
+            font-size:22px;
+            color:#eeeeee;
+        }
+
+        .main-btn{
+            background:linear-gradient(45deg,#ff3d00,#ff9100);
+            border-radius:40px;
+            margin-top:25px;
+            padding:0 40px;
+            font-weight:bold;
+            box-shadow:0 0 20px #ff5722;
+            transition:0.5s;
+        }
+
+        .main-btn:hover{
+            transform:scale(1.08);
+        }
+
+        .glass-card{
+            background:rgba(255,255,255,0.06);
+            border:1px solid rgba(255,255,255,0.1);
+            border-radius:25px;
+            padding:30px;
+            backdrop-filter:blur(12px);
+            box-shadow:0 0 30px rgba(255,87,34,0.3);
+            transition:0.5s;
+            min-height:350px;
+            margin-bottom:30px;
+        }
+
+        .glass-card:hover{
+            transform:translateY(-10px);
+            box-shadow:0 0 35px rgba(255,87,34,0.8);
+        }
+
+        .glass-card img{
+            width:100%;
+            height:220px;
+            object-fit:cover;
+            border-radius:18px;
+            margin-bottom:20px;
+        }
+
+        .section-title{
+            text-align:center;
+            margin:70px 0 40px;
+            color:#ff7043;
+            font-weight:bold;
+        }
+
+        .icon-fire{
+            font-size:60px;
+            color:#ff5722;
+            margin-bottom:20px;
+            text-shadow:0 0 20px #ff5722;
+        }
+
+        .stats{
+            text-align:center;
+            padding:25px;
+            border-radius:20px;
+            background:rgba(255,255,255,0.05);
+            box-shadow:0 0 25px rgba(255,87,34,0.4);
+            transition:0.4s;
+        }
+
+        .stats:hover{
+            transform:scale(1.05);
+        }
+
+        .stats h3{
+            color:#ff9800;
+            font-size:45px;
+            font-weight:bold;
+        }
+
+        .analytics-box{
+            background:rgba(0,0,0,0.7);
+            border-radius:25px;
+            padding:40px;
+            margin-top:50px;
+            box-shadow:0 0 40px rgba(255,87,34,0.5);
+        }
+
+        .analytics-box li{
+            margin-bottom:18px;
+            font-size:18px;
+        }
+
+        .moving-banner{
+            white-space:nowrap;
+            overflow:hidden;
+            background:#ff3d00;
+            padding:15px;
+            margin-top:20px;
+        }
+
+        .moving-banner span{
+            display:inline-block;
+            padding-left:100%;
+            animation:moveText 18s linear infinite;
+            font-weight:bold;
+            font-size:20px;
+        }
+
+        @keyframes moveText{
+            0%{transform:translateX(0);}
+            100%{transform:translateX(-100%);}
+        }
+
+        .floating{
+            animation:float 4s ease-in-out infinite;
+        }
+
+        @keyframes float{
+            0%{transform:translateY(0px);}
+            50%{transform:translateY(-15px);}
+            100%{transform:translateY(0px);}
+        }
+
+        footer{
+            background:black;
+            padding:30px;
+            margin-top:80px;
+            text-align:center;
+            border-top:2px solid #ff5722;
+        }
+
+    </style>
+
+</head>
+<body>
+
+<nav>
+    <div class="nav-wrapper container">
+
+        <a href="/" class="brand-logo">
+            SHOE LOGISTICS
+        </a>
+
+        <ul class="right hide-on-med-and-down">
+            <li><a href="/">Home</a></li>
+            <li><a href="/create">Create Shipment</a></li>
+            <li><a href="/read">Inventory</a></li>
+            <li><a href="/chart">Analytics</a></li>
+        </ul>
+
+    </div>
+</nav>
+
+<div class="moving-banner">
+    <span>
+        LIVE SHIPMENT TRACKING • AI ANALYTICS • PREMIUM SHOE INVENTORY • WAREHOUSE MANAGEMENT • FAST DELIVERY SYSTEM
+    </span>
+</div>
+
+<div class="container hero animate__animated animate__fadeIn">
+
+    <h1>
+        Dark Fire Shoe Logistics
+    </h1>
+
+    <p>
+        Advanced Logistics, Inventory Tracking, Analytics Dashboard & Smart Shipment Management
+    </p>
+
+    <a href="/create" class="btn-large main-btn waves-effect waves-light">
+        CREATE SHIPMENT
+    </a>
+
+</div>
+
+<div class="container">
+
+    <h3 class="section-title">
+        Premium Shoe Collections
+    </h3>
+
+    <div class="row">
+
+        <div class="col s12 m4">
+            <div class="glass-card animate__animated animate__fadeInUp">
+
+                <img src="https://assets.adidas.com/images/w_600,f_auto,q_auto/7d22df0d6e4c4cf7b3ef9f3f7e9c0e7_9366/Ultraboost_5_Shoes_White_ID8812_01_standard.jpg">
+
+                <i class="material-icons icon-fire">local_fire_department</i>
+
+                <h5>Adidas Ultraboost 5</h5>
+
+                <p>
+                    High performance running shoe with responsive boost cushioning and premium comfort.
+                </p>
+
+                <h6>Price : ₹18,999</h6>
+                <h6>Quantity Available : 120</h6>
+                <h6>Warehouse : Bengaluru</h6>
+
+            </div>
+        </div>
+
+        <div class="col s12 m4">
+            <div class="glass-card animate__animated animate__fadeInUp floating">
+
+                <img src="https://static.nike.com/a/images/t_PDP_1728_v1/f_auto,q_auto:eco/0f7d0957-11b7-4cba-9c2d-5d58a3b16130/AIR+MAX+270.png">
+
+                <i class="material-icons icon-fire">flash_on</i>
+
+                <h5>Nike Air Max 270</h5>
+
+                <p>
+                    Stylish sneaker collection with air cushioning and premium streetwear design.
+                </p>
+
+                <h6>Price : ₹14,499</h6>
+                <h6>Quantity Available : 85</h6>
+                <h6>Warehouse : Mumbai</h6>
+
+            </div>
+        </div>
+
+        <div class="col s12 m4">
+            <div class="glass-card animate__animated animate__fadeInUp">
+
+                <img src="https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa/global/393772/01/sv01/fnd/IND/fmt/png/RS-X-Geek-Sneakers">
+
+                <i class="material-icons icon-fire">whatshot</i>
+
+                <h5>Puma RS-X</h5>
+
+                <p>
+                    Lightweight sporty sneakers designed for comfort and logistics performance shipments.
+                </p>
+
+                <h6>Price : ₹11,999</h6>
+                <h6>Quantity Available : 95</h6>
+                <h6>Warehouse : Chennai</h6>
+
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<div class="container">
+
+    <h3 class="section-title">
+        Logistics Statistics
+    </h3>
+
+    <div class="row">
+
+        <div class="col s12 m3">
+            <div class="stats">
+                <i class="material-icons large orange-text">inventory</i>
+                <h3>2500+</h3>
+                <p>Total Shoes</p>
+            </div>
+        </div>
+
+        <div class="col s12 m3">
+            <div class="stats">
+                <i class="material-icons large deep-orange-text">local_shipping</i>
+                <h3>320</h3>
+                <p>Shipments</p>
+            </div>
+        </div>
+
+        <div class="col s12 m3">
+            <div class="stats">
+                <i class="material-icons large yellow-text">analytics</i>
+                <h3>98%</h3>
+                <p>Delivery Rate</p>
+            </div>
+        </div>
+
+        <div class="col s12 m3">
+            <div class="stats">
+                <i class="material-icons large red-text">warehouse</i>
+                <h3>12</h3>
+                <p>Warehouses</p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<div class="container analytics-box">
+
+    <h3 class="orange-text">
+        Smart Analytics Features
+    </h3>
+
+    <ul>
+        <li>✔ Real Time Shipment Tracking</li>
+        <li>✔ Inventory Quantity Monitoring</li>
+        <li>✔ Warehouse Distribution Management</li>
+        <li>✔ Delivery Status Analytics</li>
+        <li>✔ Product Price Tracking</li>
+        <li>✔ Interactive Chart.js Dashboard</li>
+        <li>✔ Premium Materialize CSS User Interface</li>
+        <li>✔ Responsive Dark Fire Theme Design</li>
+    </ul>
+
+</div>
+
+<footer>
+
+    <h5 class="orange-text">
+        Shoe Logistics Management System
+    </h5>
+
+    <p>
+        Flask • SQLite • Materialize CSS • Chart.js Analytics Dashboard
+    </p>
+
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+
+</body>
+</html>
+```
+
+---
+
+# Apply Same Theme to Other Pages
+
+Use these styles in:
+
+* `create.html`
+* `read.html`
+* `update.html`
+* `delete.html`
+* `chart.html`
+
+## Add this inside `<style>` section
+
+```css
+body{
+    background:linear-gradient(rgba(0,0,0,0.9), rgba(20,0,0,0.95));
+    color:white;
+    font-family:'Poppins', sans-serif;
+}
+
+nav{
+    background:linear-gradient(90deg,#000000,#1a0000,#330000);
+}
+
+.card, table{
+    background:rgba(255,255,255,0.06);
+    color:white;
+    border-radius:20px;
+    backdrop-filter:blur(10px);
+}
+
+.btn{
+    background:linear-gradient(45deg,#ff3d00,#ff9100);
+    border-radius:30px;
+}
+
+input, textarea{
+    color:white;
+}
+
+th{
+    color:#ff9800;
+}
+```
+
+---
+
+# Add Fire Animation Background
+
+Add this below `<body>` tag in all pages:
+
+```html
+<div class="fire-bg"></div>
+```
+
+Add this CSS:
+
+```css
+.fire-bg{
+    position:fixed;
+    width:100%;
+    height:100%;
+    top:0;
+    left:0;
+    background:radial-gradient(circle at bottom,#ff5722,transparent 70%);
+    opacity:0.15;
+    animation:pulse 4s infinite;
+    z-index:-1;
+}
+
+@keyframes pulse{
+    0%{opacity:0.1;}
+    50%{opacity:0.25;}
+    100%{opacity:0.1;}
+}
+```
+
+---
+
+# Chart Page Improvements
+
+Inside `chart.html`, add:
+
+```html
+<h3 class="orange-text center-align">
+    Logistics Analytics Dashboard
+</h3>
+
+<p class="center-align">
+    Real time inventory statistics, delivery tracking and shipment performance.
+</p>
+```
+
+Use multiple Chart.js charts:
+
+* Bar Chart
+* Pie Chart
+* Doughnut Chart
+* Line Graph
+
+---
+
+# Professional Features Added
+
+✔ Dark Fire Theme
+✔ Animated Interface
+✔ Floating Cards
+✔ Moving Banner
+✔ Professional Navbar
+✔ Shoe Product Showcase
+✔ Price Information
+✔ Quantity Information
+✔ Warehouse Information
+✔ Logistics Statistics
+✔ Responsive Design
+✔ Premium Dashboard Layout
+✔ Chart Analytics Ready
+✔ Interactive Hover Effects
+✔ Glassmorphism UI
+✔ Shipment Tracking Interface

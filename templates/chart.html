@@ -1,0 +1,87 @@
+<!-- templates/chart.html -->
+
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Charts & Analytics</title>
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<nav>
+    <div class="nav-wrapper blue">
+        <a href="/" class="brand-logo center">Shoe Logistics</a>
+
+        <ul class="left hide-on-med-and-down">
+            <li><a href="/">Home</a></li>
+            <li><a href="/create">Create</a></li>
+            <li><a href="/read">Read</a></li>
+            <li><a href="/chart">Charts</a></li>
+        </ul>
+    </div>
+</nav>
+
+<div class="container">
+
+    <h4>Charts & Analytics</h4>
+
+    <div class="card">
+        <div class="card-content">
+
+            <canvas id="myChart"></canvas>
+
+        </div>
+    </div>
+
+</div>
+
+<script>
+
+const ctx = document.getElementById('myChart');
+
+new Chart(ctx, {
+
+    type: 'bar',
+
+    data: {
+
+        labels: [
+            'Delivered',
+            'Pending',
+            'In Transit',
+            'Total Quantity'
+        ],
+
+        datasets: [{
+
+            label: 'Logistics Analytics',
+
+            data: [
+                {{ delivered }},
+                {{ pending }},
+                {{ transit }},
+                {{ total }}
+            ],
+
+            borderWidth: 1
+
+        }]
+    },
+
+    options: {
+        responsive: true
+    }
+
+});
+
+</script>
+
+</body>
+</html>

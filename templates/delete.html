@@ -1,0 +1,57 @@
+<!-- templates/delete.html -->
+
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Delete Shipment</title>
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+
+</head>
+
+<body>
+
+<nav>
+    <div class="nav-wrapper blue">
+        <a href="/" class="brand-logo center">Shoe Logistics</a>
+
+        <ul class="left hide-on-med-and-down">
+            <li><a href="/">Home</a></li>
+            <li><a href="/create">Create</a></li>
+            <li><a href="/read">Read</a></li>
+            <li><a href="/chart">Charts</a></li>
+        </ul>
+    </div>
+</nav>
+
+<div class="container">
+
+    <h4>Delete Shipment</h4>
+
+    <div class="card red lighten-4">
+
+        <div class="card-content">
+
+            <p>
+                Are you sure you want to delete
+                shipment ID {{ shoe.id }} ?
+            </p>
+
+            <form method="POST">
+
+                <button class="btn red">
+                    Confirm Delete
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
